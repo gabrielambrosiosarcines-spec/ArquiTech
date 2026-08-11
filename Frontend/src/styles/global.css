@@ -1,0 +1,99 @@
+:root {
+  font-family: Inter, Segoe UI, Arial, sans-serif;
+  color: #202020;
+  background: #f6f6f6;
+  font-synthesis: none;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100%;
+}
+
+body {
+  min-height: 100vh;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin-top: 0;
+}
+
+.btn-primary,
+.btn-secondary {
+  min-height: 44px;
+  padding: 0 18px;
+  border-radius: 8px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-weight: 750;
+}
+
+.btn-primary {
+  border: 0;
+  background: #e4a000;
+  color: white;
+}
+
+.btn-primary:hover {
+  background: #cf9000;
+}
+
+.btn-secondary {
+  border: 1px solid #ddd;
+  background: white;
+  color: #333;
+}
+
+.field {
+  display: grid;
+  gap: 7px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.field input,
+.field select {
+  height: 44px;
+  padding: 0 12px;
+  border: 1px solid #d7d7d7;
+  border-radius: 8px;
+  background: white;
+  outline: none;
+}
+
+.field input:focus,
+.field select:focus {
+  border-color: #e4a000;
+  box-shadow: 0 0 0 3px rgba(228, 160, 0, 0.14);
+}
+
+.field small {
+  color: #c63f3f;
+}
+
+.field--error input,
+.field--error select {
+  border-color: #d45b5b;
+}
